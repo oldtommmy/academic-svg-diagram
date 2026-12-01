@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+examples/*.svg
+examples/*.pdf
+examples/*.png
